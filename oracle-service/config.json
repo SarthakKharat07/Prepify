@@ -1,0 +1,35 @@
+{
+  "chainId": 31337,
+  "usdc": "0x5FbDB2315678afecb367f032d93F642f64180aa3",
+  "oracle": "0xe7f1725E7734CE288F8367e1Bb143E90bb3F0512",
+  "factory": "0x9fE46736679d2D9a65F0992F2272dE9f3c7fa6e0",
+  "markets": [
+    {
+      "id": 1,
+      "name": "Stripe Valuation",
+      "symbol": "STRIPE-PERP",
+      "marketAddress": "0xE451980132E65465d0a498c53f0b5227326Dd73F",
+      "vaultAddress": "0x75537828f2ce51be7289709686A69CbFDbB714F1",
+      "initialPrice": 70.0,
+      "priceDecimals": 8
+    },
+    {
+      "id": 2,
+      "name": "US CPI YoY",
+      "symbol": "CPI-PERP",
+      "marketAddress": "0xa783CDc72e34a174CCa57a6d9a74904d0Bec05A9",
+      "vaultAddress": "0x5392A33F7F677f59e833FEBF4016cDDD88fF9E67",
+      "initialPrice": 3.2,
+      "priceDecimals": 8
+    },
+    {
+      "id": 3,
+      "name": "Austin Housing Index",
+      "symbol": "ATX-HOUSING-PERP",
+      "marketAddress": "0x61ef99673A65BeE0512b8d1eB1aA656866D24296",
+      "vaultAddress": "0xB30dAf0240261Be564Cea33260F01213c47AAa0D",
+      "initialPrice": 245.0,
+      "priceDecimals": 8
+    }
+  ]
+}

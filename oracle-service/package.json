@@ -1,0 +1,13 @@
+{
+  "name": "perpify-oracle-service",
+  "version": "1.0.0",
+  "description": "Mock oracle price feed service for Perpify DEX",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "viem": "^2.19.4"
+  }
+}
